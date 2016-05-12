@@ -1,0 +1,3 @@
+Pro použití webového rozhraní si musí uživatel nahrát obsah složky `src/web` na webový server. Po spuštění souborem `index.html`se webové rozhraní spustí. Zde si vybere, který dotazník chce uživatel vyplnit. 
+
+Otázky vybraného dotazníku aplikace načte z XML souboru a vykreslí jej uživateli pomocí HTML, CSS a JavaScriptu do formuláře na webové stránce. Uživatel poté daný dotazník zodpoví. Po zodpovězení jej odešle aplikace na server, kde se dotazník zpracuje a uloží se zde zadané odpovědi.
