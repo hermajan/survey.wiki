@@ -1,0 +1,12 @@
+Jan Hermann ([@hermajan](https://github.com/hermajan))
+* leader
+* creates web interface for rendering questions using HTML, CSS and JavaScript
+
+Peter Petkanič ([@cabrenn](https://github.com/cabrenn))
+* creates XML file with questions
+
+Jakub Gavlas ([@gavlasj](https://github.com/gavlasj))
+* creates application for creating and editing questionnaires in Java
+
+Martin Gálik ([@MartinGalik](https://github.com/MartinGalik))
+* creates desktop interface for creating and editing questionnaires in Java
