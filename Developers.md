@@ -1,6 +1,6 @@
 Jan Hermann ([@hermajan](https://github.com/hermajan))
 * leader
-* creates web interface for rendering questions using HTML, CSS and JavaScript
+* creates web interface for rendering questions using HTML, CSS, JavaScript and Java
 
 Peter Petkanič ([@cabrenn](https://github.com/cabrenn))
 * creates XML file with questions
