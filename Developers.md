@@ -4,6 +4,7 @@ Jan Hermann ([@hermajan](https://github.com/hermajan))
 
 Peter Petkanič ([@cabrenn](https://github.com/cabrenn))
 * creates XML file with questions
+* creates application for creating and editing questionnaires in Java
 
 Jakub Gavlas ([@gavlasj](https://github.com/gavlasj))
 * creates application for creating and editing questionnaires in Java
