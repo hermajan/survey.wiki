@@ -12,3 +12,5 @@ For selected questionnaire, application loads the `survey.xml` file with questio
 
 Once the user fills in answers and submits them application sends <abbr title="Asynchronous JavaScript and XML">AJAX</abbr> request with answers to the server where the questionnaire is processed through the <abbr title="JavaServer Pages">JSP</abbr> scriptlet. Filled answers are stored on the server in `responses.xml` file. Then application shows the message about saving responses.
 ![Response page](https://github.com/hermajan/survey/blob/master/doc/web_response.png)
+
+Also web interface runs on [https://hermajan.net/survey/index.html](https://hermajan.net/survey/index.html).
