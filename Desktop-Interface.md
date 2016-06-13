@@ -14,4 +14,4 @@ Survey title and Description can be either created or edited and so can be Quest
 Questions and Answers to them can be created or edited here 
 ![](https://github.com/hermajan/survey/blob/master/doc/Answers.png)
 
-Application works with survey.xml from which the surveys are loaded and to which the surveys are saved.
+Application works with `survey.xml` from which the surveys are loaded and to which the surveys are saved.
