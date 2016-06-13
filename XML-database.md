@@ -1,7 +1,7 @@
-Our application will use XML as its database which are located in `src/xml`.
+Our application is using XML as its database which are located in `src/xml` folder.
 
 The database consists of two XML files:
-* for surveys itself, this database stores all information needed for survey render in web `survey.xml`
-* for survey responses, this database stores all survey responses from users `response.xml`
+* for surveys itself, this database stores all information needed for survey rendering in a web interface in the `survey.xml` file
+* for survey responses, this database stores all survey responses from users in the `response.xml` file
 
 XML Schema is used to verify XML files.
