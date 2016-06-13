@@ -10,4 +10,4 @@ Jakub Gavlas ([@gavlasj](https://github.com/gavlasj))
 * creates application for creating and editing questionnaires in Java
 
 Martin Gálik ([@MartinGalik](https://github.com/MartinGalik))
-* creates desktop interface for creating and editing questionnaires in Java
+* creates engine for the application
