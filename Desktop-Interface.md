@@ -1,7 +1,6 @@
 User can use the desktop interface to
 * edit existing questionnaires
 * create a new questionnaire
-* see answers for a questionnaire
 
 Desktop Application and Interface are used for creating new surveys which are saved to XML file or for loading already existing surveys from XML and editing them.
 
