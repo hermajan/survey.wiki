@@ -1,4 +1,4 @@
-Our application is using XML as its database which are located in `src/xml` folder.
+Our application is using XML as its database which are located in the `src/xml` folder.
 
 The database consists of two XML files:
 * for surveys itself, this database stores all information needed for survey rendering in a web interface in the `survey.xml` file
