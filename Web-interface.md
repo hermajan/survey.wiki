@@ -3,7 +3,7 @@ Web interface is used for answering questions from users and storing responses f
 ## Instalation
 To access the web interface, a user must first download `survey_web.war` archive with the web interface from [Releases](https://github.com/hermajan/survey/releases). Then it is needed to upload content of the archive to the [Apache Tomcat](https://tomcat.apache.org/) server to the `webapps` folder. After uploading a user must start the Tomcat server with script `bin/startup.sh` (on Linux) or `bin/startup.bat` (on Windows).
 
-## Running
+## Usage
 Opening file `index.html` in a web browser with URL of server starts web interface. There Survey loads list of available questionnaires on the page and the user can select which the questionnaire wants to fill in.
 ![Home page](https://github.com/hermajan/survey/blob/master/doc/web_home.png)
 
